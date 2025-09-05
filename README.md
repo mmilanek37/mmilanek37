@@ -10,7 +10,7 @@ At Thorlabs in the Measurement Systems division, I worked across mechanical desi
 
 
 ## Featured Projects
-- **Stage Calibration Simulator** — Synthetic 2D stage with configurable systematic/repeatability error; benchmark calibration strategies
+- **Stage Calibration Simulator** — Synthetic 2D stage with configurable systematic/repeatability error; benchmark calibration strategies. UNDER DEVELOPMENT -- Will invite on request but prefer to do a quick demo. Demo tutorial will be made public (and probably the whole repo) by 9/12/2025. See https://x.com/QuiverAndError/status/1963641874259828743 for a recent Twitter thread of progress.
 
 - **Bayesian Optimization for Additive Manufacturing** — Co-founded inTinker, where we used Bayesian Optimization to guide 3D printing experiments and optimize process parameters. Code repo available on request; planning a public synthetic-data version for this portfolio.
 
