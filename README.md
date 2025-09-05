@@ -21,8 +21,6 @@ At Thorlabs in the Measurement Systems division, I worked across mechanical desi
 - **LinkedIn:** [www.linkedin.com/in/matthew-milanek]
 - **Github:** github.com/mmilanek37
 
-## Other hobbies/interests/fun facts
-
 ## Currently Working On
 Pursuing full-time opportunities in ML/AI applied to engineering while building portfolio projects, advancing skills in computer vision, computational geometry, machine learning, and running a profitable side business flipping and restoring gym equipment.
 
